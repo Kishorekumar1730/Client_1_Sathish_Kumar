@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# GovSchemes & Loans Recommendation Portal
 
-## Getting Started
+## Purpose
+This project is a responsive web-based Recommendation MVP designed to help citizens discover relevant Government Schemes and Loans using profile and eligibility matching.
 
-First, run the development server:
+## System Architecture
+The application uses a strict, modular decoupled architecture:
+*   **Frontend**: React (Vite) + Tailwind CSS (v4) + React Router + React Hook Form + Zod validation.
+*   **Backend**: Python FastAPI + Pydantic + SQLAlchemy + Alembic.
+*   **Database**: PostgreSQL.
+*   **Recommendation Engine**: A decoupled Python rules-based engine engineered for future ML interchangeability.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Technology Stack
+*   **Node.js / npm**: Managing frontend dependencies.
+*   **Python 3.11+**: Managing backend runtime and ML-ready environment.
+*   **FastAPI / Uvicorn**: High-performance REST API.
+*   **SQLAlchemy / Alembic**: Database abstraction and migrations.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Setup Requirements
+1.  Node.js (v18+)
+2.  Python (v3.11+)
+3.  PostgreSQL Server
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Environment Variables
+Environment variables should be created from the provided templates:
+*   Copy `frontend/.env.example` to `frontend/.env.local`
+*   Copy `backend/.env.example` to `backend/.env`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+*Warning: Never commit real credentials to source control.*
 
-## Learn More
+## Database Setup & Migrations
+1.  Ensure PostgreSQL is running and the database matches your `.env` configuration.
+2.  Activate your Python virtual environment: `cd backend && .\venv\Scripts\activate`
+3.  Run migrations: `alembic upgrade head`
 
-To learn more about Next.js, take a look at the following resources:
+## Development Commands
+*   **Frontend**: `cd frontend && npm run dev`
+*   **Backend**: `cd backend && .\venv\Scripts\activate && uvicorn main:app --reload`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Testing Instructions (Planned)
+*   **Frontend**: Vitest (Unit tests) & Playwright (E2E)
+*   **Backend**: Pytest
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Deployment Guidance
+*   **Frontend**: Static build (`npm run build`) deployable via Nginx, Vercel, or AWS S3.
+*   **Backend**: Docker container utilizing Uvicorn/Gunicorn, orchestrated via AWS ECS, Azure App Service, or equivalent.
+*   **Database**: Managed PostgreSQL instance (e.g., AWS RDS, Supabase).

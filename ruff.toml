@@ -1,0 +1,17 @@
+src = ["backend", "Webscrap"]
+exclude = [
+    "backend/venv",
+    ".venv",
+    "frontend/node_modules",
+    "node_modules",
+    "dist",
+    ".git",
+    ".ruff_cache",
+]
+
+[lint]
+select = ["E", "F", "W", "I", "UP"]
+ignore = ["E501"]
+
+[lint.isort]
+known-first-party = ["app"]

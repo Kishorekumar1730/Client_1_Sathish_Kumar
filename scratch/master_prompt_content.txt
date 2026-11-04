@@ -1,0 +1,754 @@
+<USER_REQUEST>
+# MASTER PROMPT: Complete Project Analysis, Technical Documentation & Comprehensive PDF Report
+
+## Project-Wide A-to-Z Analysis
+
+### 1. Primary Objective
+
+I want you to perform a complete, in-depth analysis of my entire existing project.
+
+Your task is to understand the project from its initial concept to its current implementation by inspecting the actual project source code, folders, files, configurations, database, frontend, backend, APIs, integrations, workflows, and deployment setup.
+
+After completing the analysis, generate a comprehensive, professionally structured PDF document that explains the entire project in detail.
+
+The documentation must help someone understand:
+
+- What the project is.
+- Why the project was developed.
+- What problems it solves.
+- Who the intended users are.
+- What features and modules it contains.
+- How every component works.
+- How the frontend, backend, database, and AI components communicate.
+- What has actually been implemented.
+- What is partially completed or still pending.
+- How the entire application works internally.
+- What improvements and development activities are required.
+
+**Important:** Do not provide a superficial overview. I need a complete technical and functional understanding of the actual project.
+
+---
+
+## 2. Project Concept and Business Understanding
+
+First, investigate and understand the project's original concept and purpose.
+
+Document:
+
+1. Project introduction.
+2. Project vision and mission, if defined.
+3. Problem statement.
+4. Existing problems the project aims to solve.
+5. Proposed solution.
+6. Primary objectives.
+7. Secondary objectives.
+8. Target audience.
+9. User categories and their requirements.
+10. Unique selling propositions (USPs).
+11. Core differentiating features.
+12. Expected outcomes and benefits.
+13. Business logic and operational model, wherever implemented or documented.
+
+Explain the project in simple language as well as from a technical perspective.
+
+Do not invent business objectives or features that are not supported by the available project evidence.
+
+---
+
+## 3. Complete Project Structure Analysis
+
+Inspect the entire project directory recursively.
+
+Analyse:
+
+- Root directory.
+- Frontend directories.
+- Backend directories.
+- Database-related directories.
+- Configuration files.
+- Environment configuration.
+- Components.
+- Pages and screens.
+- Services.
+- Utilities.
+- Hooks.
+- Context providers.
+- Models and schemas.
+- Controllers.
+- Routes.
+- Middleware.
+- API integrations.
+- AI-related files.
+- Background workers.
+- Scheduled jobs.
+- Testing directories.
+- Deployment configurations.
+- Documentation files.
+- Dependencies and packages.
+
+For each important directory and file, explain:
+
+- Its name and location.
+- Its purpose.
+- Its responsibility.
+- Its relationship with other files.
+- Which functionality depends on it.
+- Whether it is actively used.
+- Its implementation status.
+
+Include a complete project directory tree in the PDF.
+
+Do not ignore important files simply because their names appear unfamiliar.
+
+---
+
+## 4. Complete Module and Feature Analysis
+
+Identify every module, submodule, feature, and functionality available in the project.
+
+For each module, provide:
+
+1. Module name.
+2. Module objective.
+3. Main functionalities.
+4. Subfeatures.
+5. User interactions.
+6. Frontend implementation.
+7. Backend implementation.
+8. Database dependencies.
+9. API dependencies.
+10. AI integrations, if applicable.
+11. Internal workflow.
+12. Dependencies on other modules.
+13. Current implementation status.
+14. Missing functionality.
+15. Known issues and limitations.
+
+Create a complete module-wise feature matrix.
+
+Classify each feature using these statuses:
+
+- Completed and Verified.
+- Partially Implemented.
+- Pending.
+- Not Implemented.
+- Broken or Not Working.
+- Unable to Verify.
+
+Clearly distinguish between a feature that exists in the UI and one that actually works end to end.
+
+---
+
+## 5. Frontend Architecture and UI/UX Analysis
+
+Perform a detailed analysis of the complete frontend.
+
+Investigate:
+
+- Frontend framework and version.
+- Programming languages.
+- UI libraries.
+- Styling frameworks.
+- Design system.
+- Theme configuration.
+- Component architecture.
+- Routing architecture.
+- Navigation structure.
+- State management.
+- Context management.
+- API communication.
+- Authentication interfaces.
+- Form validation.
+- Error handling.
+- Loading states.
+- Responsive design.
+- Accessibility.
+- Search and filtering.
+- Data rendering.
+- User experience.
+
+Document every major page and screen.
+
+For each page, explain:
+
+- Page purpose.
+- Components used.
+- User actions.
+- Data displayed.
+- APIs called.
+- Backend dependencies.
+- Navigation flow.
+- Current working status.
+
+Identify unused components, duplicated implementations, inconsistent designs, broken navigation, and missing frontend integrations.
+
+Include architecture diagrams and user interface flow diagrams wherever useful.
+
+---
+
+## 6. Backend Architecture and API Analysis
+
+Inspect the complete backend implementation.
+
+Document:
+
+- Backend framework and version.
+- Server architecture.
+- Application entry points.
+- Route structure.
+- Controllers.
+- Services.
+- Business logic.
+- Middleware.
+- Authentication.
+- Authorization.
+- Request validation.
+- Error handling.
+- Logging.
+- API integrations.
+- Background processing.
+- Scheduled tasks.
+- File processing.
+- AI service communication.
+
+Create a complete API documentation table containing:
+
+| API Endpoint | HTTP Method | Purpose | Request | Response | Authentication | Status |
+|---|---|---|---|---|---|---|
+
+Inspect each API to establish whether it is genuinely connected to the intended frontend and database.
+
+Identify:
+
+- Missing endpoints.
+- Unused endpoints.
+- Incomplete APIs.
+- Broken integrations.
+- Hardcoded data.
+- Mock responses.
+- In-memory data storage.
+- Incorrect business logic.
+- Security weaknesses.
+
+Explain the complete request-response lifecycle between frontend and backend.
+
+---
+
+## 7. Database Architecture and Data Flow
+
+Analyse the entire database implementation.
+
+Document:
+
+1. Database technology and version.
+2. Database connection architecture.
+3. Database configuration.
+4. Tables and collections.
+5. Models and schemas.
+6. Fields and data types.
+7. Primary and foreign keys.
+8. Relationships.
+9. Indexes.
+10. Constraints.
+11. Migrations.
+12. Seed data.
+13. CRUD operations.
+14. Data validation.
+15. Backup and recovery mechanisms.
+
+For every important table or collection, explain:
+
+- Purpose.
+- Fields.
+- Relationships.
+- Which module uses it.
+- Which APIs read or modify it.
+- Whether actual data is being stored.
+
+Include an Entity Relationship Diagram (ERD).
+
+Explain how data travels from the frontend to the backend and finally to the database, including how it is retrieved and displayed.
+
+Identify duplicate records, missing relationships, schema inconsistencies, and data integrity issues.
+
+Never expose database passwords or credentials in the report.
+
+---
+
+## 8. AI Integration and Automation Analysis
+
+If the project contains AI-powered features, investigate their actual implementation in depth.
+
+Document:
+
+- AI models and providers.
+- Model versions, where identifiable.
+- API integrations.
+- Prompt engineering.
+- Input processing.
+- Output processing.
+- Data extraction.
+- Classification.
+- Recommendation systems.
+- Automation workflows.
+- Background execution.
+- Model limitations.
+- Error handling.
+- Cost considerations.
+- Rate limits.
+- Security and privacy.
+
+For the Government Schemes and Loans functionality, specifically investigate:
+
+- Government portal discovery.
+- Automated website monitoring.
+- Web scraping.
+- PDF and document extraction.
+- Scheme and loan information extraction.
+- Eligibility identification.
+- Scheme categorization.
+- Duplicate detection.
+- Source verification.
+- Status classification.
+- Database storage.
+- Scheduled monitoring.
+- Automatic updates.
+- Application integration.
+
+Determine whether the system genuinely performs these activities or whether they are only planned, partially implemented, or represented by sample data.
+
+Explain whether the AI model operates continuously or is invoked by background workers and scheduled tasks.
+
+Do not claim 24/7 automation without execution and infrastructure evidence.
+
+---
+
+## 9. Complete Application Workflow Analysis
+
+Explain the actual working flow of the entire application.
+
+For every major user journey, document:
+
+1. User entry point.
+2. Initial screen.
+3. User action.
+4. Frontend processing.
+5. API request.
+6. Backend processing.
+7. Database interaction.
+8. AI processing, if applicable.
+9. API response.
+10. Frontend rendering.
+11. Final user outcome.
+
+Provide detailed workflow diagrams.
+
+For the Government Schemes and Loans application, investigate relevant workflows such as:
+
+- User registration and login.
+- User profile management.
+- Scheme discovery.
+- Loan discovery.
+- Search and filtering.
+- Eligibility checking.
+- Scheme details.
+- Application redirection.
+- Application tracking, if implemented.
+- AI-powered assistance.
+- Notifications.
+- Admin management.
+- Automated scheme discovery and updates.
+
+Only document workflows supported by actual implementation or project requirements. Clearly label proposed workflows.
+
+---
+
+## 10. Authentication, Security and Privacy Audit
+
+Inspect:
+
+- Authentication architecture.
+- Authorization and role management.
+- Password handling.
+- Session management.
+- Token handling.
+- API security.
+- Input sanitization.
+- SQL injection risks.
+- Cross-Site Scripting (XSS).
+- Cross-Site Request Forgery (CSRF).
+- Rate limiting.
+- CORS configuration.
+- File upload security.
+- Sensitive data storage.
+- Environment variable management.
+- User privacy.
+- Logging of sensitive information.
+
+Identify security vulnerabilities and provide recommendations.
+
+Do not expose credentials, API keys, tokens, passwords, or confidential information in the PDF.
+
+Do not modify security configurations during the initial analysis.
+
+---
+
+## 11. External Integrations and Third-Party Services
+
+Identify every external service and integration used by the project.
+
+For each integration, explain:
+
+- Service name.
+- Purpose.
+- Integration method.
+- API endpoints or SDKs, where relevant.
+- Authentication mechanism.
+- Data exchanged.
+- Dependent modules.
+- Current operational status.
+- Rate limits or known restrictions.
+- Failure handling.
+
+Identify integrations that are configured but not working, planned but not implemented, or no longer used.
+
+---
+
+## 12. Testing, Debugging and Code Quality
+
+Analyse the project's testing and code quality.
+
+Inspect:
+
+- Unit tests.
+- Integration tests.
+- API tests.
+- End-to-end tests.
+- Frontend tests.
+- Backend tests.
+- Database tests.
+- AI workflow tests.
+- Build validation.
+- Type checking.
+- Linting.
+- Error logs.
+- Runtime exceptions.
+
+Identify:
+
+- Bugs.
+- Broken workflows.
+- Console errors.
+- Failed API requests.
+- Unhandled exceptions.
+- Performance bottlenecks.
+- Duplicate code.
+- Dead code.
+- Poor architectural patterns.
+- Missing test coverage.
+
+Clearly distinguish verified bugs from potential risks.
+
+---
+
+## 13. Deployment and Infrastructure Analysis
+
+Investigate the complete deployment architecture.
+
+Document:
+
+- Hosting provider.
+- Frontend deployment.
+- Backend deployment.
+- Database hosting.
+- Domain configuration.
+- DNS.
+- SSL/TLS.
+- Environment configuration.
+- Build process.
+- Deployment pipeline.
+- CI/CD.
+- Background worker hosting.
+- Scheduler infrastructure.
+- Logging and monitoring.
+- Backup strategy.
+- Scalability.
+- Availability and recovery.
+
+Explain how the application currently runs in development and production.
+
+If deployment has not been configured, identify what is missing.
+
+Do not assume that local execution means production readiness.
+
+---
+
+## 14. Technology Stack Documentation
+
+Prepare a complete technology stack table.
+
+| Layer | Technology | Version | Purpose | Implementation Status |
+|---|---|---|---|---|
+| Frontend | | | | |
+| Backend | | | | |
+| Database | | | | |
+| AI/ML | | | | |
+| Authentication | | | | |
+| APIs | | | | |
+| Background Jobs | | | | |
+| Hosting | | | | |
+| Testing | | | | |
+| Deployment | | | | |
+
+Use the actual installed packages, configuration files, and source code to identify technologies and versions.
+
+Do not recommend replacing the current stack unless there is a clearly justified technical reason.
+
+---
+
+## 15. Project Progress and Implementation Assessment
+
+Prepare an honest project progress report.
+
+For every module and feature, identify:
+
+- Completed work.
+- Partially completed work.
+- Pending work.
+- Missing functionality.
+- Broken functionality.
+- Dependencies.
+- Blockers.
+- Technical risks.
+
+Provide a progress summary based on verifiable implementation evidence.
+
+Do not calculate an arbitrary completion percentage.
+
+If a percentage is provided, explain the measurement methodology and distinguish code completion from functional verification.
+
+---
+
+## 16. Issues, Risks and Technical Recommendations
+
+Create a prioritized list of issues.
+
+Classify them as:
+
+- Critical.
+- High.
+- Medium.
+- Low.
+
+For each issue, provide:
+
+1. Issue description.
+2. Affected module.
+3. Root cause, if verified.
+4. Technical impact.
+5. User impact.
+6. Recommended solution.
+7. Dependencies.
+8. Priority.
+
+Separate actual problems from potential improvements.
+
+---
+
+## 17. Future Development Roadmap
+
+Based on the actual project status, prepare a practical development roadmap.
+
+Organize it into:
+
+- Immediate fixes.
+- Pending feature completion.
+- Backend improvements.
+- Frontend improvements.
+- Database improvements.
+- AI and automation improvements.
+- Security improvements.
+- Testing.
+- Deployment.
+- Performance and scalability.
+- Long-term enhancements.
+
+For each activity, mention:
+
+- Objective.
+- Required work.
+- Dependencies.
+- Expected outcome.
+- Priority.
+
+Do not mark future recommendations as existing features.
+
+---
+
+# 18. Required Architecture and Visual Diagrams
+
+Include professional, readable diagrams in the PDF wherever appropriate.
+
+Required diagrams:
+
+1. Overall System Architecture.
+2. Frontend Architecture.
+3. Backend Architecture.
+4. Database Entity Relationship Diagram.
+5. Frontend-to-Backend Communication Flow.
+6. Backend-to-Database Data Flow.
+7. Authentication Workflow.
+8. Major User Journey Flowcharts.
+9. AI Processing Architecture.
+10. Background Job and Scheduler Workflow.
+11. External API Integration Architecture.
+12. Deployment Architecture.
+
+All diagrams must represent the actual implementation.
+
+If an architecture component is not implemented, show it separately as planned or proposed rather than depicting it as operational.
+
+---
+
+# 19. Final PDF Document Structure
+
+Generate one comprehensive PDF with the following structure:
+
+1. Professional Cover Page.
+2. Document Information and Version.
+3. Table of Contents.
+4. Executive Summary.
+5. Project Introduction.
+6. Problem Statement and Objectives.
+7. Project Vision and Scope.
+8. Target Audience and User Roles.
+9. Complete Project Structure.
+10. Complete Module and Feature List.
+11. Detailed Module-Wise Analysis.
+12. Frontend Architecture.
+13. UI/UX and Navigation Analysis.
+14. Backend Architecture.
+15. API Documentation.
+16. Database Architecture.
+17. Database Schema and ER Diagram.
+18. AI and Automation Analysis.
+19. Complete Application Workflows.
+20. Authentication and Security.
+21. External Integrations.
+22. Testing and Code Quality.
+23. Deployment and Infrastructure.
+24. Complete Technology Stack.
+25. Current Implementation Status.
+26. Project Progress Assessment.
+27. Issues and Technical Risks.
+28. Recommendations.
+29. Future Development Roadmap.
+30. Final Technical Assessment.
+31. Glossary of Technical Terms.
+32. Appendix: Important Files, Configurations and Evidence.
+
+Add subsections wherever necessary. Do not restrict the report to a fixed page count. The depth and accuracy of the documentation are more important than the number of pages.
+
+---
+
+# 20. PDF Design and Formatting Requirements
+
+The final PDF must look like a professional software architecture and technical documentation report prepared by an experienced software engineering team.
+
+Follow these formatting standards:
+
+- A4 page size.
+- Professional cover page.
+- Consistent typography.
+- Clear heading hierarchy.
+- Proper margins and spacing.
+- Page numbers.
+- Header and footer.
+- Clickable table of contents, if supported.
+- Professional tables.
+- Readable architecture diagrams.
+- Properly formatted code references.
+- Consistent terminology.
+- Clear section numbering.
+- Appropriate diagrams and flowcharts.
+- No overlapping content.
+- No clipped text.
+- No broken tables.
+- No unnecessary blank pages.
+
+Use a clean, modern, enterprise-style visual design.
+
+Ensure that all diagrams, tables, and technical explanations remain readable when viewed on a normal computer screen or printed.
+
+---
+
+# 21. Strict Analysis Rules
+
+These instructions are mandatory:
+
+1. Inspect the actual existing project before writing the documentation.
+2. Analyse the entire codebase, not just the main folders.
+3. Do not assume that a feature is working because its UI exists.
+4. Do not assume that an API works because an endpoint is defined.
+5. Do not assume that database integration works because a database connection is configured.
+6. Do not assume that AI automation works because an AI API key or prompt exists.
+7. Do not invent missing modules, features, APIs, technologies, or workflows.
+8. Do not hide unfinished or broken functionality.
+9. Do not replace actual implementation details with generic explanations.
+10. Clearly separate actual implementation, documented requirements, and future recommendations.
+11. Include evidence from source files and configurations wherever possible.
+12. If something cannot be verified, explicitly mention it.
+13. Protect all confidential information and credentials.
+14. Do not modify, delete, restructure, or overwrite any existing project files during the analysis.
+15. Do not make database changes or trigger potentially destructive operations.
+16. Do not deploy or publish anything during this task.
+
+---
+
+# 22. Final Deliverables
+
+I expect the following deliverables:
+
+**Deliverable 1: Complete Project Documentation PDF**
+
+A detailed, professional PDF explaining the entire project from concept to current implementation.
+
+**Deliverable 2: Complete Module and Feature Matrix**
+
+A module-wise breakdown with implementation statuses.
+
+**Deliverable 3: Technology Stack and Architecture Documentation**
+
+A clear explanation of the technologies, system architecture, APIs, database, and integrations.
+
+**Deliverable 4: Current Project Status and Gap Analysis**
+
+A truthful assessment of completed, partially completed, pending, broken, and unverified functionality.
+
+**Deliverable 5: Future Development Roadmap**
+
+A prioritized plan for completing and improving the project.
+
+All deliverables must be included in the final PDF or provided as clearly organized supporting documents where necessary.
+
+## Final Instruction
+
+Do not start developing new features or modifying the existing project.
+
+First, understand the entire project thoroughly. Inspect the actual implementation, verify its functionality wherever safely possible, document every important component, and identify all gaps.
+
+Only after completing the analysis should you generate the final PDF.
+
+**My ultimate objective is to have one complete reference document that allows me, my co-founders, developers, technical team members, and future team members to understand the entire project without having to inspect the source code from scratch.**
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-11-04T18:43:35+05:30.
+
+The user's current state is as follows:
+Other open documents:
+- c:\Users\kisho\Desktop\Client_01_Sathish_Kumar\backend\app\core\config.py (LANGUAGE_UNSPECIFIED)
+- c:\Users\kisho\Desktop\Client_01_Sathish_Kumar\docs\engineering_standards.md (LANGUAGE_UNSPECIFIED)
+- c:\Users\kisho\Desktop\Client_01_Sathish_Kumar\README.md (LANGUAGE_UNSPECIFIED)
+- c:\Users\kisho\Desktop\Client_01_Sathish_Kumar\frontend\.env.example (LANGUAGE_UNSPECIFIED)
+- c:\Users\kisho\Desktop\Client_01_Sathish_Kumar\backend\.env.example (LANGUAGE_UNSPECIFIED)
+</ADDITIONAL_METADATA>

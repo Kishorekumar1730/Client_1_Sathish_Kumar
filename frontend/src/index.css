@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors - Authoritative, Trustworthy Government Design System */
+  /* Primary Action Blue */
+  --color-primary-50: #edf4ff;
+  --color-primary-100: #dbeafe;
+  --color-primary-200: #c6dcff;
+  --color-primary-300: #93c5fd;
+  --color-primary-400: #60a5fa;
+  --color-primary-500: #2b6cb0;
+  --color-primary-600: #2457c5;
+  --color-primary-700: #1d46a0;
+  --color-primary-800: #153a85;
+  --color-primary-900: #17365d;
+  --color-primary-950: #0f2440;
+
+  /* Primary Deep Navy - Authority & Trust */
+  --color-navy-50: #f0f4f9;
+  --color-navy-100: #dce4ef;
+  --color-navy-200: #b9cadf;
+  --color-navy-300: #8aa6c9;
+  --color-navy-400: #5d81b0;
+  --color-navy-500: #3c6294;
+  --color-navy-600: #2c4c78;
+  --color-navy-700: #223c60;
+  --color-navy-800: #1c3350;
+  --color-navy-900: #17365d;
+  --color-navy-950: #0d1b2a;
+
+  /* Secondary / Accent - Warm Gold for credit callouts and notice badges */
+  --color-secondary-50: #fef9ee;
+  --color-secondary-100: #fdf0d5;
+  --color-secondary-500: #b47d00;
+  --color-secondary-600: #946200;
+  --color-secondary-700: #734c00;
+
+  /* Neutrals - High readability, WCAG AA compliant */
+  --color-slate-50: #f5f7fa;
+  --color-slate-100: #edf1f6;
+  --color-slate-200: #d8e0ea;
+  --color-slate-300: #b8c5d6;
+  --color-slate-400: #8f9ea9;
+  --color-slate-500: #6b7c93;
+  --color-slate-600: #52637a;
+  --color-slate-700: #3a4b60;
+  --color-slate-800: #243346;
+  --color-slate-900: #172b4d;
+
+  /* Semantic Status Colors */
+  --color-success-50: #ebf6ee;
+  --color-success-100: #d4edd9;
+  --color-success-200: #b3e2c4;
+  --color-success-500: #1f9d60;
+  --color-success-600: #18794e;
+  --color-success-700: #13603d;
+  
+  --color-warning-50: #fef7e6;
+  --color-warning-100: #fdedc6;
+  --color-warning-200: #fce1a6;
+  --color-warning-500: #b47d00;
+  --color-warning-600: #946200;
+  --color-warning-700: #784e00;
+  
+  --color-error-50: #fef3f2;
+  --color-error-100: #fee4e2;
+  --color-error-200: #fecdca;
+  --color-error-500: #d92d20;
+  --color-error-600: #b42318;
+  --color-error-700: #912018;
+  
+  --color-info-50: #edf4ff;
+  --color-info-100: #dbeafe;
+  --color-info-200: #c6dcff;
+  --color-info-500: #2457c5;
+  --color-info-700: #1d46a0;
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Subtle, accessible shadows */
+  --shadow-2xs: 0 1px 2px 0 rgb(16 24 40 / 0.04);
+  --shadow-xs: 0 1px 2px 0 rgb(16 24 40 / 0.05);
+  --shadow-sm: 0 1px 3px 0 rgb(16 24 40 / 0.08), 0 1px 2px -1px rgb(16 24 40 / 0.08);
+  --shadow-DEFAULT: 0 2px 4px -1px rgb(16 24 40 / 0.06), 0 1px 2px -1px rgb(16 24 40 / 0.04);
+  --shadow-md: 0 4px 8px -2px rgb(16 24 40 / 0.08), 0 2px 4px -2px rgb(16 24 40 / 0.06);
+  --shadow-lg: 0 8px 16px -4px rgb(16 24 40 / 0.08), 0 4px 6px -2px rgb(16 24 40 / 0.04);
+  --shadow-card: 0 1px 3px 0 rgb(16 24 40 / 0.06), 0 1px 2px -1px rgb(16 24 40 / 0.06);
+  --shadow-hover: 0 4px 8px -2px rgb(16 24 40 / 0.08), 0 2px 4px -2px rgb(16 24 40 / 0.04);
+
+  /* Restrained, standard border radii */
+  --radius-sm: 0.25rem;
+  --radius-btn: 0.375rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-card: 0.5rem;
+  --radius-xl: 0.75rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-slate-50);
+    color: var(--color-slate-900);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    color: var(--color-slate-900);
+    font-weight: 700;
+    letter-spacing: -0.015em;
+  }
+  
+  /* Focus outlines for accessibility */
+  *:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px var(--color-primary-600);
+  }
+}
+
+/* Reusable clean utilities */
+@layer utilities {
+  .gov-container {
+    width: 100%;
+    max-width: 1240px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .gov-card {
+    background-color: #ffffff;
+    border: 1px solid var(--color-slate-200);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-xs);
+  }
+
+  .gov-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.125rem 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: 0.25rem;
+  }
+}
+

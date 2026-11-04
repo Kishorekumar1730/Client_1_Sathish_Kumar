@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /enquiry/
+Disallow: /recommendations/
+
+Sitemap: https://www.govschemes-recommendations.com/sitemap.xml
