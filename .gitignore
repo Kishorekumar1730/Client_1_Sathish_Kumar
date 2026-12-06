@@ -32,3 +32,6 @@ Thumbs.db
 # Local scratch & generated previews
 scratch/
 
+
+# Local Netlify folder
+.netlify
