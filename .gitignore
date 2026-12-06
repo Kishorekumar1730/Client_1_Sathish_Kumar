@@ -28,3 +28,7 @@ backend/.pytest_cache/
 # OS
 .DS_Store
 Thumbs.db
+
+# Local scratch & generated previews
+scratch/
+
